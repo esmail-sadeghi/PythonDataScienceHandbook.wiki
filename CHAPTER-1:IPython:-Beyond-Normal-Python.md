@@ -44,3 +44,12 @@ maybe the command you’re executing produces a result that you’d prefer not t
 in your output history, perhaps so that it can be deallocated when other references are
 removed. The easiest way to suppress the output of a command is to add a semicolon
 to the end of the line
+
+## IPython and Shell Commands
+
+- When working interactively with the standard Python interpreter, one of the frustra
+tions you’ll face is the need to switch between multiple windows to access Python
+tools and system command-line tools. IPython bridges this gap, and gives you a syn
+tax for executing shell commands directly from within the IPython terminal. The
+magic happens with the exclamation point: anything appearing after ! on a line will
+be executed not by the Python kernel, but by the system command line.
