@@ -22,3 +22,25 @@ vides a shortcut to the source code with the double question mark (??)
 
 IPython’s other useful interface is the use of the Tab key for autocompletion and
 exploration of the contents of objects, modules, and namespaces
+
+## Input and Output History
+
+- Previously we saw that the IPython shell allows you to access previous commands
+with the up and down arrow keys, or equivalently the Ctrl-p/Ctrl-n shortcuts. Addi
+tionally, in both the shell and the notebook, IPython exposes several ways to obtain
+the output of previous commands, as well as string versions of the commands them
+selves. We’ll explore those here
+
+## Underscore Shortcuts and Previous Outputs
+
+- The standard Python shell contains just one simple shortcut for accessing previous
+output; the variable _ (i.e., a single underscore) is kept updated with the previous out
+put; this works in IPython as well
+
+## Suppressing Output
+
+Sometimes you might wish to suppress the output of a statement Or
+maybe the command you’re executing produces a result that you’d prefer not to store
+in your output history, perhaps so that it can be deallocated when other references are
+removed. The easiest way to suppress the output of a command is to add a semicolon
+to the end of the line
