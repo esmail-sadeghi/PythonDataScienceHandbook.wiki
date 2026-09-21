@@ -58,3 +58,8 @@ be executed not by the Python kernel, but by the system command line.
 
 - You can use any command that works at the command line in IPython by prefixing it
 with the ! character. 
+
+## Passing Values to and from the Shell
+
+- Shell commands can not only be called from IPython, but can also be made to inter
+act with the IPython namespace. 
