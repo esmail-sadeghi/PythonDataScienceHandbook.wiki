@@ -53,3 +53,8 @@ tools and system command-line tools. IPython bridges this gap, and gives you a s
 tax for executing shell commands directly from within the IPython terminal. The
 magic happens with the exclamation point: anything appearing after ! on a line will
 be executed not by the Python kernel, but by the system command line.
+
+## Shell Commands in IPython
+
+- You can use any command that works at the command line in IPython by prefixing it
+with the ! character. 
