@@ -13,3 +13,15 @@ many Python objects. The standard mutable multielement container in Python is th
 list. 
 
 ## A Python List Is More Than Just a List
+
+## Fixed-Type Arrays in Python
+
+- Python offers several different options for storing data in efficient, fixed-type data
+buffers. The built-in array module (available since Python 3.3) can be used to create
+dense arrays of a uniform type
+
+## NumPy Standard Data Types
+
+- NumPy arrays contain values of a single type, so it is important to have detailed
+knowledge of those types and their limitations. Because NumPy is built in C, the
+types will be familiar to users of C, Fortran, and other related languages.
