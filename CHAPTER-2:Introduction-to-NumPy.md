@@ -54,4 +54,4 @@ doing this is with the reshape() method.
 ## Array Concatenation and Splitting
 
 - All of the preceding routines worked on single arrays. It’s also possible to combine
-multiple arrays into one, and to conversely split a single array into multiple arrays.
+multiple arrays into one, and to conversely split a single array into multiple arrays
