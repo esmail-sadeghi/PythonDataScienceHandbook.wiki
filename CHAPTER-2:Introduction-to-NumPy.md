@@ -55,3 +55,28 @@ doing this is with the reshape() method.
 
 - All of the preceding routines worked on single arrays. It’s also possible to combine
 multiple arrays into one, and to conversely split a single array into multiple arrays
+
+## Computation on NumPy Arrays: Universal Functions
+
+- Up until now, we have been discussing some of the basic nuts and bolts of NumPy; in
+the next few sections, we will dive into the reasons that NumPy is so important in the
+Python data science world. Namely, it provides an easy and flexible interface to opti
+mized computation with arrays of data.
+Computation on NumPy arrays can be very fast, or it can be very slow. The key to
+making it fast is to use vectorized operations, generally implemented through Num
+Py’s universal functions (ufuncs). This section motivates the need for NumPy’s ufuncs,
+which can be used to make repeated calculations on array elements much more effi
+cient. It then introduces many of the most common and useful arithmetic ufuncs
+available in the NumPy package.
+
+## The Slowness of Loops
+
+- Python’s default implementation (known as CPython) does some operations very
+slowly. This is in part due to the dynamic, interpreted nature of the language: the fact
+that types are flexible, so that sequences of operations cannot be compiled down to
+efficient machine code as in languages like C and Fortran. 
+
+## Introducing UFuncs
+
+- For many types of operations, NumPy provides a convenient interface into just this
+kind of statically typed, compiled routine. This is known as a vectorized operation.
