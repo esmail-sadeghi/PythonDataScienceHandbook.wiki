@@ -98,3 +98,8 @@ minimum and maximum, quantiles, etc.).NumPy has fast built-in aggregation functi
 
 - As a quick example, consider computing the sum of all values in an array. Python
 itself can do this using the built-in sum function
+
+## Minimum and Maximum
+
+- Similarly, Python has built-in min and max functions, used to find the minimum value
+and maximum value of any given array
