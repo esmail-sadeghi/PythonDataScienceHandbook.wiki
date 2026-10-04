@@ -80,3 +80,8 @@ efficient machine code as in languages like C and Fortran.
 
 - For many types of operations, NumPy provides a convenient interface into just this
 kind of statically typed, compiled routine. This is known as a vectorized operation.
+
+## Exploring NumPy’s UFuncs
+
+- Ufuncs exist in two flavors: unary ufuncs, which operate on a single input, and binary
+ufuncs, which operate on two inputs.
