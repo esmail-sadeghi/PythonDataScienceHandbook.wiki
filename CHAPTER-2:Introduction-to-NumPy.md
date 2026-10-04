@@ -85,3 +85,16 @@ kind of statically typed, compiled routine. This is known as a vectorized operat
 
 - Ufuncs exist in two flavors: unary ufuncs, which operate on a single input, and binary
 ufuncs, which operate on two inputs.
+
+## Aggregations: Min, Max, and Everything in Between
+
+- Often when you are faced with a large amount of data, a first step is to compute sum
+mary statistics for the data in question. Perhaps the most common summary statistics
+are the mean and standard deviation, which allow you to summarize the “typical” val
+ues in a dataset, but other aggregates are useful as well (the sum, product, median,
+minimum and maximum, quantiles, etc.).NumPy has fast built-in aggregation functions for working on arrays
+
+## Summing the Values in an Array
+
+- As a quick example, consider computing the sum of all values in an array. Python
+itself can do this using the built-in sum function
