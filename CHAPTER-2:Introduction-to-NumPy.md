@@ -103,3 +103,10 @@ itself can do this using the built-in sum function
 
 - Similarly, Python has built-in min and max functions, used to find the minimum value
 and maximum value of any given array
+
+## Computation on Arrays: Broadcasting
+
+- Another means of vectoriz
+ing operations is to use NumPy’s broadcasting functionality. Broadcasting is simply a
+set of rules for applying binary ufuncs (addition, subtraction, multiplication, etc.) on
+arrays of different sizes.
