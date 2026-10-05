@@ -134,3 +134,8 @@ otherwise manipulate values in an array based on some criterion
 ufuncs, and focused in particular on arithmetic operators. We saw that using +, -, *, /,and others on arrays leads to element-wise operations. NumPy also implements com
 parison operators such as < (less than) and > (greater than) as element-wise ufuncs.
 The result of these comparison operators is always an array with a Boolean data type.
+
+## Modifying Values with Fancy Indexing
+
+- Just as fancy indexing can be used to access parts of an array, it can also be used to
+modify parts of an array. 
