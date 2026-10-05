@@ -127,3 +127,10 @@ raised.
 - This section covers the use of Boolean masks to examine and manipulate values
 within NumPy arrays. Masking comes up when you want to extract, modify, count, or
 otherwise manipulate values in an array based on some criterion
+
+## Comparison Operators as ufuncs
+
+- In “Computation on NumPy Arrays: Universal Functions” on page 50 we introduced
+ufuncs, and focused in particular on arithmetic operators. We saw that using +, -, *, /,and others on arrays leads to element-wise operations. NumPy also implements com
+parison operators such as < (less than) and > (greater than) as element-wise ufuncs.
+The result of these comparison operators is always an array with a Boolean data type.
