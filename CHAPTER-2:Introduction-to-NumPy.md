@@ -121,3 +121,9 @@ one with fewer dimensions is padded with ones on its leading (left) side.
 with shape equal to 1 in that dimension is stretched to match the other shape.
 • Rule 3: If in any dimension the sizes disagree and neither is equal to 1, an error is
 raised.
+
+## Comparisons, Masks, and Boolean Logic
+
+- This section covers the use of Boolean masks to examine and manipulate values
+within NumPy arrays. Masking comes up when you want to extract, modify, count, or
+otherwise manipulate values in an array based on some criterion
