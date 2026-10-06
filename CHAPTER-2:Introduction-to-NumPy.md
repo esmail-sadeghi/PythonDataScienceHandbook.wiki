@@ -148,3 +148,11 @@ sort algorithm, though mergesort and heapsort are also available. For most appli
 tions, the default quicksort is more than sufficient.
 To return a sorted version of the array without modifying the input, you can use
 np.sor
+
+## Partial Sorts: Partitioning
+
+- Sometimes we’re not interested in sorting the entire array, but simply want to find the
+K smallest values in the array. NumPy provides this in the np.partition function.
+np.partition takes an array and a number K; the result is a new array with the small
+est K values to the left of the partition, and the remaining values to the right, in arbi
+trary order
