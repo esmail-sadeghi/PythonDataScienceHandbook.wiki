@@ -139,3 +139,12 @@ The result of these comparison operators is always an array with a Boolean data 
 
 - Just as fancy indexing can be used to access parts of an array, it can also be used to
 modify parts of an array. 
+
+## Fast Sorting in NumPy: np.sort and np.argsort
+
+- Although Python has built-in sort and sorted functions to work with lists, we won’t
+discuss them here because NumPy’s np.sort function turns out to be much more efficient and useful for our purposes. By default np.sort uses an �N log N, quick
+sort algorithm, though mergesort and heapsort are also available. For most applica
+tions, the default quicksort is more than sufficient.
+To return a sorted version of the array without modifying the input, you can use
+np.sor
