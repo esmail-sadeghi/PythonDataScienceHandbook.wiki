@@ -160,3 +160,8 @@ trary order
 ## Creating Structured Arrays
 
 - Structured array data types can be specified in a number of ways. 
+
+## More Advanced Compound Types
+
+- It is possible to define even more advanced compound types. For example, you can
+create a type where each element contains an array or matrix of values.
