@@ -165,3 +165,9 @@ trary order
 
 - It is possible to define even more advanced compound types. For example, you can
 create a type where each element contains an array or matrix of values.
+
+## RecordArrays: Structured Arrays with a Twist
+
+- NumPy also provides the np.recarray class, which is almost identical to the struc
+tured arrays just described, but with one additional feature: fields can be accessed as
+attributes rather than as dictionary keys.
