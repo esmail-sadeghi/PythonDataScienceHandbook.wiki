@@ -156,3 +156,7 @@ K smallest values in the array. NumPy provides this in the np.partition function
 np.partition takes an array and a number K; the result is a new array with the small
 est K values to the left of the partition, and the remaining values to the right, in arbi
 trary order
+
+## Creating Structured Arrays
+
+- Structured array data types can be specified in a number of ways. 
