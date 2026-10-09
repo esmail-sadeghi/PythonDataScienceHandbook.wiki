@@ -1,1 +1,33 @@
 # CHAPTER 3:Data Manipulation with Pandas
+
+## Introducing Pandas Objects
+
+- At the very basic level, Pandas objects can be thought of as enhanced versions of
+NumPy structured arrays in which the rows and columns are identified with labels
+rather than simple integer indices. As we will see during the course of this chapter,
+Pandas provides a host of useful tools, methods, and functionality on top of the basic
+data structures, but nearly everything that follows will require an understanding of
+what these structures are. Thus, before we go any further, let’s introduce these three
+fundamental Pandas data structures: the Series, DataFrame, and Index.
+
+## The Pandas Series Object
+
+- A Pandas Series is a one-dimensional array of indexed data.
+
+## Series as generalized NumPy array
+
+- From what we’ve seen so far, it may look like the Series object is basically inter
+changeable with a one-dimensional NumPy array. The essential difference is the pres
+ence of the index: while the NumPy array has an implicitly defined integer index used
+to access the values, the Pandas Series has an explicitly defined index associated with
+the values.
+
+## Series as specialized dictionary
+
+- In this way, you can think of a Pandas Series a bit like a specialization of a Python
+dictionary. A dictionary is a structure that maps arbitrary keys to a set of arbitrary
+values, and a Series is a structure that maps typed keys to a set of typed values. This
+typing is important: just as the type-specific compiled code behind a NumPy array
+makes it more efficient than a Python list for certain operations, the type information
+of a Pandas Series makes it much more efficient than Python dictionaries for certain
+operations.
