@@ -56,3 +56,10 @@ combinations thereof (e.g., arr[:, [1, 5]]). Here we’ll look at similar means 
 accessing and modifying values in Pandas Series and DataFrame objects. If you have
 used the NumPy patterns, the corresponding patterns in Pandas will feel very famil
 iar, though there are a few quirks to be aware of
+
+## Data Selection in Series
+
+- As we saw in the previous section, a Series object acts in many ways like a one
+dimensional NumPy array, and in many ways like a standard Python dictionary. If we
+keep these two overlapping analogies in mind, it will help us to understand the pat
+terns of data indexing and selection in these arrays.
