@@ -70,3 +70,20 @@ terns of data indexing and selection in these arrays.
 and in other ways like a dictionary of Series structures sharing the same index.
 These analogies can be helpful to keep in mind as we explore data selection within
 this structure.
+
+## Operating on Data in Pandas
+
+- One of the essential pieces of NumPy is the ability to perform quick element-wise
+operations, both with basic arithmetic (addition, subtraction, multiplication, etc.) and
+with more sophisticated operations (trigonometric functions, exponential and loga
+rithmic functions, etc.). Pandas inherits much of this functionality from NumPy, and
+the ufuncs that we introduced in “Computation on NumPy Arrays: Universal Func
+tions” on page 50 are key to this.
+Pandas includes a couple useful twists, however: for unary operations like negation
+and trigonometric functions, these ufuncs will preserve index and column labels in the
+output, and for binary operations such as addition and multiplication, Pandas will
+automatically align indices when passing the objects to the ufunc. This means that
+keeping the context of data and combining data from different sources—both poten
+tially error-prone tasks with raw NumPy arrays—become essentially foolproof ones
+with Pandas. We will additionally see that there are well-defined operations between
+one-dimensional Series structures and two-dimensional DataFrame structures.
