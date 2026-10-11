@@ -92,3 +92,8 @@ one-dimensional Series structures and two-dimensional DataFrame structures.
 
 - Because Pandas is designed to work with NumPy, any NumPy ufunc will work on
 Pandas Series and DataFrame objects. 
+
+## UFuncs: Index Alignment
+
+- For binary operations on two Series or DataFrame objects, Pandas will align indices
+in the process of performing the operation.
