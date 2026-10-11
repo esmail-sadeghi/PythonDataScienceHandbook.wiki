@@ -87,3 +87,8 @@ keeping the context of data and combining data from different sources—both pot
 tially error-prone tasks with raw NumPy arrays—become essentially foolproof ones
 with Pandas. We will additionally see that there are well-defined operations between
 one-dimensional Series structures and two-dimensional DataFrame structures.
+
+## Ufuncs: Index Preservation
+
+- Because Pandas is designed to work with NumPy, any NumPy ufunc will work on
+Pandas Series and DataFrame objects. 
