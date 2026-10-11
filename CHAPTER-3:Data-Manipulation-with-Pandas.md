@@ -63,3 +63,10 @@ iar, though there are a few quirks to be aware of
 dimensional NumPy array, and in many ways like a standard Python dictionary. If we
 keep these two overlapping analogies in mind, it will help us to understand the pat
 terns of data indexing and selection in these arrays.
+
+## Data Selection in DataFrame
+
+- Recall that a DataFrame acts in many ways like a two-dimensional or structured array,
+and in other ways like a dictionary of Series structures sharing the same index.
+These analogies can be helpful to keep in mind as we explore data selection within
+this structure.
