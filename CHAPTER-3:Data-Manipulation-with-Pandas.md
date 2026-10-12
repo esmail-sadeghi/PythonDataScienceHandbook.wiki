@@ -109,3 +109,10 @@ in the process of performing the operation.
 and column alignment is similarly maintained. Operations between a DataFrame and
 a Series are similar to operations between a two-dimensional and one-dimensional
 NumPy array. 
+
+## Handling Missing Data
+
+- The difference between data found in many tutorials and data in the real world is that
+real-world data is rarely clean and homogeneous. In particular, many interesting
+datasets will have some amount of data missing. To make matters even more compli
+cated, different data sources may indicate missing data in different ways.
