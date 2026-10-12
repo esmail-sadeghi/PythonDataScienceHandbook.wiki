@@ -97,3 +97,15 @@ Pandas Series and DataFrame objects.
 
 - For binary operations on two Series or DataFrame objects, Pandas will align indices
 in the process of performing the operation.
+
+## UFuncs: Index Alignment
+
+- For binary operations on two Series or DataFrame objects, Pandas will align indices
+in the process of performing the operation. 
+
+## Ufuncs: Operations Between DataFrame and Series
+
+- When you are performing operations between a DataFrame and a Series, the index
+and column alignment is similarly maintained. Operations between a DataFrame and
+a Series are similar to operations between a two-dimensional and one-dimensional
+NumPy array. 
