@@ -116,3 +116,13 @@ NumPy array.
 real-world data is rarely clean and homogeneous. In particular, many interesting
 datasets will have some amount of data missing. To make matters even more compli
 cated, different data sources may indicate missing data in different ways
+
+## Trade-Offs in Missing Data Conventions
+
+- A number of schemes have been developed to indicate the presence of missing data in
+a table or DataFrame. Generally, they revolve around one of two strategies: using a
+mask that globally indicates missing values, or choosing a sentinel value that indicates
+a missing entry.
+In the masking approach, the mask might be an entirely separate Boolean array, or it
+may involve appropriation of one bit in the data representation to locally indicate the
+null status of a value.
