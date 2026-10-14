@@ -126,3 +126,9 @@ a missing entry.
 In the masking approach, the mask might be an entirely separate Boolean array, or it
 may involve appropriation of one bit in the data representation to locally indicate the
 null status of a value.
+
+## Operating on Null Values
+
+- As we have seen, Pandas treats None and NaN as essentially interchangeable for indi
+cating missing or null values. To facilitate this convention, there are several useful
+methods for detecting, removing, and replacing null values in Pandas data structures.
