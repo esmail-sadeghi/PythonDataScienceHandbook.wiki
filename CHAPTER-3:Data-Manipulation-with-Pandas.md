@@ -132,3 +132,10 @@ null status of a value.
 - As we have seen, Pandas treats None and NaN as essentially interchangeable for indi
 cating missing or null values. To facilitate this convention, there are several useful
 methods for detecting, removing, and replacing null values in Pandas data structures.
+
+## MultiIndex as extra dimension
+
+- You might notice something else here: we could easily have stored the same data
+using a simple DataFrame with index and column labels. In fact, Pandas is built with
+this equivalence in mind. The unstack() method will quickly convert a multiply
+indexed Series into a conventionally indexed DataFrame:
