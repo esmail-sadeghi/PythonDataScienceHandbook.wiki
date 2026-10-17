@@ -91,7 +91,7 @@ one-dimensional Series structures and two-dimensional DataFrame structures.
 ## Ufuncs: Index Preservation
 
 - Because Pandas is designed to work with NumPy, any NumPy ufunc will work on
-Pandas Series and DataFrame objects. 
+Pandas Series and DataFrame objects 
 
 ## UFuncs: Index Alignment
 
