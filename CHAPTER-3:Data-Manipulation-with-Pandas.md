@@ -12,7 +12,7 @@ fundamental Pandas data structures: the Series, DataFrame, and Index.
 
 ## The Pandas Series Object
 
-- A Pandas Series is a one-dimensional array of indexed data.
+- A Pandas Series is a one-dimensional array of indexed data
 
 ## Series as generalized NumPy array
 
