@@ -138,4 +138,9 @@ methods for detecting, removing, and replacing null values in Pandas data struct
 - You might notice something else here: we could easily have stored the same data
 using a simple DataFrame with index and column labels. In fact, Pandas is built with
 this equivalence in mind. The unstack() method will quickly convert a multiply
-indexed Series into a conventionally indexed DataFrame:
+indexed Series into a conventionally indexed DataFrame.
+
+## Methods of MultiIndex Creation
+
+- The most straightforward way to construct a multiply indexed Series or DataFrame
+is to simply pass a list of two or more index arrays to the constructor.
