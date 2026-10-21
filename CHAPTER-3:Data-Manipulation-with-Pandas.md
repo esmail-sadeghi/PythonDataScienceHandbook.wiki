@@ -143,4 +143,4 @@ indexed Series into a conventionally indexed DataFrame.
 ## Methods of MultiIndex Creation
 
 - The most straightforward way to construct a multiply indexed Series or DataFrame
-is to simply pass a list of two or more index arrays to the constructor.
+is to simply pass a list of two or more index arrays to the constructor
