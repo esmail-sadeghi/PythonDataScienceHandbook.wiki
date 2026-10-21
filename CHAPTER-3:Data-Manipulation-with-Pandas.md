@@ -144,3 +144,8 @@ indexed Series into a conventionally indexed DataFrame.
 
 - The most straightforward way to construct a multiply indexed Series or DataFrame
 is to simply pass a list of two or more index arrays to the constructor
+
+## Indexing and Slicing a MultiIndex
+
+- Indexing and slicing on a MultiIndex is designed to be intuitive, and it helps if you
+think about the indices as added dimensions
