@@ -171,3 +171,9 @@ the MultiIndex slicing operations will fail if the index is not sorted.
 this can be accomplished with the reset_index method. Calling this on the popula
 tion dictionary will result in a DataFrame with a state and year column holding the
 information that was formerly in the index
+
+## Data Aggregations on Multi-Indices
+
+- We’ve previously seen that Pandas has built-in data aggregation methods, such as
+mean(), sum(), and max(). For hierarchically indexed data, these can be passed a
+level parameter that controls which subset of the data the aggregate is computed on.
