@@ -149,3 +149,7 @@ is to simply pass a list of two or more index arrays to the constructor
 
 - Indexing and slicing on a MultiIndex is designed to be intuitive, and it helps if you
 think about the indices as added dimensions
+
+## Multiply indexed Series
+
+- Consider the multiply indexed Series of state populations 
