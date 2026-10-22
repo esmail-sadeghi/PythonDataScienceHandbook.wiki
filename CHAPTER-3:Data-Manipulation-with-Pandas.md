@@ -164,3 +164,10 @@ mation in the dataset, but rearrange it for the purposes of various computations
 
 - Earlier, we briefly mentioned a caveat, but we should emphasize it more here. Many of
 the MultiIndex slicing operations will fail if the index is not sorted. 
+
+## dex setting and resetting
+
+- Another way to rearrange hierarchical data is to turn the index labels into columns;
+this can be accomplished with the reset_index method. Calling this on the popula
+tion dictionary will result in a DataFrame with a state and year column holding the
+information that was formerly in the index
