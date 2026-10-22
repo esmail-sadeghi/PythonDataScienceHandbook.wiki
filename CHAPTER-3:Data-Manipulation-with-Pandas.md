@@ -153,3 +153,9 @@ think about the indices as added dimensions
 ## Multiply indexed Series
 
 - Consider the multiply indexed Series of state populations 
+
+## Rearranging Multi-Indices
+
+- One of the keys to working with multiply indexed data is knowing how to effectively
+transform the data. There are a number of operations that will preserve all the infor
+mation in the dataset, but rearrange it for the purposes of various computations. 
