@@ -177,3 +177,31 @@ information that was formerly in the index
 - We’ve previously seen that Pandas has built-in data aggregation methods, such as
 mean(), sum(), and max(). For hierarchically indexed data, these can be passed a
 level parameter that controls which subset of the data the aggregate is computed on.
+
+## Recall: Concatenation of NumPy Arrays
+
+- Concatenation of Series and DataFrame objects is very similar to concatenation of
+NumPy arrays, which can be done via the np.concatenate function
+
+## Simple Concatenation with pd.concat
+
+- Pandas has a function, pd.concat(), which has a similar syntax to np.concatenate
+
+## Duplicate indices
+
+- One important difference between np.concatenate and pd.concat is that Pandas
+concatenation preserves indices, even if the result will have duplicate indices!
+
+## Catching the repeats as an error. 
+
+- If you’d like to simply verify that the indices in the
+result of pd.concat() do not overlap, you can specify the verify_integrity flag.
+With this set to True, the concatenation will raise an exception if there are duplicate
+indices.
+
+## Ignoring the index.    
+
+- Sometimes the index itself does not matter, and you would prefer
+it to simply be ignored. You can specify this option using the ignore_index flag. With
+this set to True, the concatenation will create a new integer index for the resulting
+Series
