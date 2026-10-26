@@ -205,3 +205,8 @@ indices.
 it to simply be ignored. You can specify this option using the ignore_index flag. With
 this set to True, the concatenation will create a new integer index for the resulting
 Series
+
+## Combining Datasets: Merge and Join
+
+- One essential feature offered by Pandas is its high-performance, in-memory join and
+merge operations. 
