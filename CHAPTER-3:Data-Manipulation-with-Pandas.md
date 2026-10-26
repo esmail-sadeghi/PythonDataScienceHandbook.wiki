@@ -219,3 +219,9 @@ conceptual foundation of operations available in most databases. The strength of
 become the building blocks of more complicated operations on any dataset. With this
 lexicon of fundamental operations implemented efficiently in a database or other pro
 gram, a wide range of fairly complicated composite operations can be performed. 
+
+## Categories of Joins
+
+- The pd.merge() function implements a number of types of joins: the one-to-one,
+many-to-one, and many-to-many joins. All three types of joins are accessed via an
+identical call to the pd.merge() interface
