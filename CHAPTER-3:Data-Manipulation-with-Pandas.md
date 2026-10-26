@@ -209,4 +209,13 @@ Series
 ## Combining Datasets: Merge and Join
 
 - One essential feature offered by Pandas is its high-performance, in-memory join and
-merge operations. 
+merge operations.
+
+## Relational Algebra
+
+- The behavior implemented in pd.merge() is a subset of what is known as relational
+algebra, which is a formal set of rules for manipulating relational data, and forms the
+conceptual foundation of operations available in most databases. The strength of the relational algebra approach is that it proposes several primitive operations, which
+become the building blocks of more complicated operations on any dataset. With this
+lexicon of fundamental operations implemented efficiently in a database or other pro
+gram, a wide range of fairly complicated composite operations can be performed. 
