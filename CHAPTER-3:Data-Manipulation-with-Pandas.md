@@ -237,3 +237,9 @@ sets: Concat and Append
 - Many-to-one joins are joins in which one of the two key columns contains duplicate
 entries. For the many-to-one case, the resulting DataFrame will preserve those dupli
 cate entries as appropriate. 
+
+## Many-to-many joins
+
+- Many-to-many joins are a bit confusing conceptually, but are nevertheless well
+defined. If the key column in both the left and right array contains duplicates, then
+the result is a many-to-many merge. 
