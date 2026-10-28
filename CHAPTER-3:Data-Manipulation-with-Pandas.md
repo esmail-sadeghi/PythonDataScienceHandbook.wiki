@@ -225,3 +225,9 @@ gram, a wide range of fairly complicated composite operations can be performed
 - The pd.merge() function implements a number of types of joins: the one-to-one,
 many-to-one, and many-to-many joins. All three types of joins are accessed via an
 identical call to the pd.merge() interface
+
+## One-to-one joins
+
+- Perhaps the simplest type of merge expression is the one-to-one join, which is in
+many ways very similar to the column-wise concatenation seen in “Combining Data
+sets: Concat and Append”
