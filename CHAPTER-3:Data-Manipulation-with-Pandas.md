@@ -230,4 +230,10 @@ identical call to the pd.merge() interface
 
 - Perhaps the simplest type of merge expression is the one-to-one join, which is in
 many ways very similar to the column-wise concatenation seen in “Combining Data
-sets: Concat and Append”
+sets: Concat and Append
+
+## Many-to-one joins
+
+- Many-to-one joins are joins in which one of the two key columns contains duplicate
+entries. For the many-to-one case, the resulting DataFrame will preserve those dupli
+cate entries as appropriate. 
