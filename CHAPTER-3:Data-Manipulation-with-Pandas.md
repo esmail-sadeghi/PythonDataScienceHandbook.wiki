@@ -218,7 +218,7 @@ algebra, which is a formal set of rules for manipulating relational data, and fo
 conceptual foundation of operations available in most databases. The strength of the relational algebra approach is that it proposes several primitive operations, which
 become the building blocks of more complicated operations on any dataset. With this
 lexicon of fundamental operations implemented efficiently in a database or other pro
-gram, a wide range of fairly complicated composite operations can be performed. 
+gram, a wide range of fairly complicated composite operations can be performed
 
 ## Categories of Joins
 
