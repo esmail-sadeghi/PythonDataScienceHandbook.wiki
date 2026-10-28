@@ -243,3 +243,10 @@ cate entries as appropriate.
 - Many-to-many joins are a bit confusing conceptually, but are nevertheless well
 defined. If the key column in both the left and right array contains duplicates, then
 the result is a many-to-many merge. 
+
+## Specification of the Merge Key
+
+- We’ve already seen the default behavior of pd.merge(): it looks for one or more
+matching column names between the two inputs, and uses this as the key. However,
+often the column names will not match so nicely, and pd.merge() provides a variety
+of options for handling this.
