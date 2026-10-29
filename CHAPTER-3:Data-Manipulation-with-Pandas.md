@@ -249,4 +249,5 @@ the result is a many-to-many merge.
 - We’ve already seen the default behavior of pd.merge(): it looks for one or more
 matching column names between the two inputs, and uses this as the key. However,
 often the column names will not match so nicely, and pd.merge() provides a variety
-of options for handling this
+of options for handling this.
+
