@@ -255,3 +255,10 @@ of options for handling this.
 
 - Most simply, you can explicitly specify the name of the key column using the on key
 word, which takes a column name or a list of column names
+
+## The left_on and right_on keywords
+
+- At times you may wish to merge two datasets with different column names; for exam
+ple, we may have a dataset in which the employee name is labeled as “name” rather
+than “employee”. In this case, we can use the left_on and right_on keywords to
+specify the two column names
