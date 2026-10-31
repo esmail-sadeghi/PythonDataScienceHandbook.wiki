@@ -266,4 +266,4 @@ specify the two column names
 ## The left_index and right_index keywords
 
 - Sometimes, rather than merging on a column, you would instead like to merge on an
-index.
+index
