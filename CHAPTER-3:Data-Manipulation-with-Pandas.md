@@ -262,3 +262,8 @@ word, which takes a column name or a list of column names
 ple, we may have a dataset in which the employee name is labeled as “name” rather
 than “employee”. In this case, we can use the left_on and right_on keywords to
 specify the two column names
+
+## The left_index and right_index keywords
+
+- Sometimes, rather than merging on a column, you would instead like to merge on an
+index.
