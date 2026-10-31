@@ -30,7 +30,7 @@ values, and a Series is a structure that maps typed keys to a set of typed value
 typing is important: just as the type-specific compiled code behind a NumPy array
 makes it more efficient than a Python list for certain operations, the type information
 of a Pandas Series makes it much more efficient than Python dictionaries for certain
-operations 
+operations .
 
 ## The Pandas DataFrame Object
 
