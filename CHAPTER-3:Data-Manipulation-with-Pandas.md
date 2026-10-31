@@ -251,3 +251,7 @@ matching column names between the two inputs, and uses this as the key. However,
 often the column names will not match so nicely, and pd.merge() provides a variety
 of options for handling this.
 
+## The on keyword
+
+- Most simply, you can explicitly specify the name of the key column using the on key
+word, which takes a column name or a list of column names
