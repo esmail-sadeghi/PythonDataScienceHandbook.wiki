@@ -20,7 +20,7 @@ fundamental Pandas data structures: the Series, DataFrame, and Index
 changeable with a one-dimensional NumPy array. The essential difference is the pres
 ence of the index: while the NumPy array has an implicitly defined integer index used
 to access the values, the Pandas Series has an explicitly defined index associated with
-the values.
+the values
 
 ## Series as specialized dictionary
 
