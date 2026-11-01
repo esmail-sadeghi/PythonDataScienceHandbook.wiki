@@ -278,3 +278,9 @@ value appears in one key column but not the other
 
 - Finally, you may end up in a case where your two input DataFrames have conflicting
 column names.
+
+## Example: US States Data
+
+- Mergent sources. Here we will consider an example of some data about US e and join operations come up most often when one is combining data from dif
+ferstates and
+their populations. 
