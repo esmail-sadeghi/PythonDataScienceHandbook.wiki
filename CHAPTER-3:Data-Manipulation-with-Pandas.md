@@ -273,3 +273,8 @@ index
 - In all the preceding examples we have glossed over one important consideration in
 performing a join: the type of set arithmetic used in the join. This comes up when a
 value appears in one key column but not the other
+
+## Overlapping Column Names: The suffixes Keyword
+
+- Finally, you may end up in a case where your two input DataFrames have conflicting
+column names.
