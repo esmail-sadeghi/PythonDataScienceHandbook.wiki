@@ -284,3 +284,9 @@ column names.
 - Mergent sources. Here we will consider an example of some data about US e and join operations come up most often when one is combining data from dif
 ferstates and
 their populations. 
+
+## Aggregation and Grouping
+
+- An essential piece of analysis of large data is efficient summarization: computing
+aggregations like sum(), mean(), median(), min(), and max(), in which a single num
+ber gives insight into the nature of a potentially large dataset.
