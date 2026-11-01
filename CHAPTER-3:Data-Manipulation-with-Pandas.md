@@ -267,3 +267,9 @@ specify the two column names
 
 - Sometimes, rather than merging on a column, you would instead like to merge on an
 index
+
+## Specifying Set Arithmetic for Joins
+
+- In all the preceding examples we have glossed over one important consideration in
+performing a join: the type of set arithmetic used in the join. This comes up when a
+value appears in one key column but not the other
