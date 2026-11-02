@@ -290,3 +290,9 @@ their populations.
 - An essential piece of analysis of large data is efficient summarization: computing
 aggregations like sum(), mean(), median(), min(), and max(), in which a single num
 ber gives insight into the nature of a potentially large dataset
+
+## Planets Data
+
+- Here we will use the Planets dataset, available via the Seaborn package . It gives information on planets that astronomers
+have discovered around other stars (known as extrasolar planets or exoplanets for
+short). It can be downloaded with a simple Seaborn command
