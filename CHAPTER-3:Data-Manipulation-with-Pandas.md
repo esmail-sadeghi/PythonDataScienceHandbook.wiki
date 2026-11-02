@@ -296,3 +296,8 @@ ber gives insight into the nature of a potentially large dataset
 - Here we will use the Planets dataset, available via the Seaborn package . It gives information on planets that astronomers
 have discovered around other stars (known as extrasolar planets or exoplanets for
 short). It can be downloaded with a simple Seaborn command
+
+## Simple Aggregation in Pandas
+
+- Earlier we explored some of the data aggregations available for NumPy arrays. As with a one
+dimensional NumPy array, for a Pandas Series the aggregates return a single value
