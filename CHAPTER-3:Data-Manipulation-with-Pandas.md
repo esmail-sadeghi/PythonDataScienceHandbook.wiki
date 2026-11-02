@@ -301,3 +301,11 @@ short). It can be downloaded with a simple Seaborn command
 
 - Earlier we explored some of the data aggregations available for NumPy arrays. As with a one
 dimensional NumPy array, for a Pandas Series the aggregates return a single value
+
+## GroupBy: Split, Apply, Combine
+
+- Simple aggregations can give you a flavor of your dataset, but often we would prefer
+to aggregate conditionally on some label or index: this is implemented in the so
+called groupby operation. The name “group by” comes from a command in the SQL
+database language, but it is perhaps more illuminative to think of it in the terms first
+coined by Hadley Wickham of Rstats fame: split, apply, combine.
