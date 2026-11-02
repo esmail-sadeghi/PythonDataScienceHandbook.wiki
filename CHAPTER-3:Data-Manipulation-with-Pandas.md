@@ -289,4 +289,4 @@ their populations.
 
 - An essential piece of analysis of large data is efficient summarization: computing
 aggregations like sum(), mean(), median(), min(), and max(), in which a single num
-ber gives insight into the nature of a potentially large dataset.
+ber gives insight into the nature of a potentially large dataset
