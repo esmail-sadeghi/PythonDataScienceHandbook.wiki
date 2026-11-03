@@ -320,3 +320,13 @@ value of the specified key.
 • The apply step involves computing some function, usually an aggregate, transfor
 mation, or filtering, within the individual groups.
 • The combine step merges the results of these operations into an output array.
+
+## The GroupBy object
+
+- The GroupBy object is a very flexible abstraction. In many ways, you can simply treat
+it as if it’s a collection of DataFrames, and it does the difficult things under the hood.
+Let’s see some examples using the Planets data.
+Perhaps the most important operations made available by a GroupBy are aggregate,
+filter, transform, and apply. We’ll discuss each of these more fully in "Aggregate, filter,
+transform, apply" , but before that let’s introduce some of the other func
+tionality that can be used with the basic GroupBy operation.
