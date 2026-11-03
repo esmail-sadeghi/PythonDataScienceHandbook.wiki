@@ -309,3 +309,14 @@ to aggregate conditionally on some label or index: this is implemented in the so
 called groupby operation. The name “group by” comes from a command in the SQL
 database language, but it is perhaps more illuminative to think of it in the terms first
 coined by Hadley Wickham of Rstats fame: split, apply, combine.
+
+## Split, apply, combine
+
+- A canonical example of this split-apply-combine operation, where the "apply" is a
+summation aggregation
+ makes clear what the GroupBy accomplishes:
+• The split step involves breaking up and grouping a DataFrame depending on the
+value of the specified key.
+• The apply step involves computing some function, usually an aggregate, transfor
+mation, or filtering, within the individual groups.
+• The combine step merges the results of these operations into an output array.
