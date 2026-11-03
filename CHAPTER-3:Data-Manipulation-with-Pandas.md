@@ -335,3 +335,8 @@ tionality that can be used with the basic GroupBy operation.
 
 - The GroupBy object supports column indexing in the same way as
 the DataFrame, and returns a modified GroupBy object.
+
+## Iteration over groups.   
+
+- The GroupBy object supports direct iteration over the groups,
+returning each group as a Series or DataFrame
