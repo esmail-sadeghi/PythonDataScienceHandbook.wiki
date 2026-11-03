@@ -330,3 +330,8 @@ Perhaps the most important operations made available by a GroupBy are aggregate,
 filter, transform, and apply. We’ll discuss each of these more fully in "Aggregate, filter,
 transform, apply" , but before that let’s introduce some of the other func
 tionality that can be used with the basic GroupBy operation.
+
+## Column indexing.    
+
+- The GroupBy object supports column indexing in the same way as
+the DataFrame, and returns a modified GroupBy object.
