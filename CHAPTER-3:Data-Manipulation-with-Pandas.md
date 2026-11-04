@@ -360,3 +360,8 @@ useful operations before combining the grouped data.
 - We’re now familiar with GroupBy aggregations with sum(), median(),
 and the like, but the aggregate() method allows for even more flexibility. It can take
 a string, a function, or a list thereof, and compute all the aggregates at once. 
+
+## Filtering.    
+
+- A filtering operation allows you to drop data based on the group proper
+ties. 
