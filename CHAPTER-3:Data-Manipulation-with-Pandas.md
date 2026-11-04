@@ -340,3 +340,23 @@ the DataFrame, and returns a modified GroupBy object.
 
 - The GroupBy object supports direct iteration over the groups,
 returning each group as a Series or DataFrame
+
+## Dispatch methods.
+- Through some Python class magic, any method not explicitly
+implemented by the GroupBy object will be passed through and called on the groups,
+whether they are DataFrame or Series objects. For example, you can use the 
+describe() method of DataFrames to perform a set of aggregations that describe each
+group in the data
+
+## Aggregate, filter, transform, apply
+
+- The preceding discussion focused on aggregation for the combine operation, but
+there are more options available. In particular, GroupBy objects have aggregate(),
+filter(), transform(), and apply() methods that efficiently implement a variety of
+useful operations before combining the grouped data.
+
+## Aggregation. 
+
+- We’re now familiar with GroupBy aggregations with sum(), median(),
+and the like, but the aggregate() method allows for even more flexibility. It can take
+a string, a function, or a list thereof, and compute all the aggregates at once. 
