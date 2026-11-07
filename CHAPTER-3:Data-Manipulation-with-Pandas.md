@@ -379,3 +379,9 @@ is to center the data by subtracting the group-wise mean
 group results. The function should take a DataFrame, and return either a Pandas
 object (e.g., DataFrame, Series) or a scalar; the combine operation will be tailored to
 the type of output returned.
+
+## Specifying the split key
+
+- In the simple examples presented before, we split the DataFrame on a single column
+name. This is just one of many options by which the groups can be defined, and we’ll
+go through some other options for group specification here.
