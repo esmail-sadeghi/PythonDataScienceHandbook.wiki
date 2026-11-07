@@ -372,3 +372,10 @@ ties.
 formation can return some transformed version of the full data to recombine. For
 such a transformation, the output is the same shape as the input. A common example
 is to center the data by subtracting the group-wise mean
+
+## The apply() method.
+
+- The apply() method lets you apply an arbitrary function to the
+group results. The function should take a DataFrame, and return either a Pandas
+object (e.g., DataFrame, Series) or a scalar; the combine operation will be tailored to
+the type of output returned.
