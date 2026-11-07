@@ -365,3 +365,10 @@ a string, a function, or a list thereof, and compute all the aggregates at once.
 
 - A filtering operation allows you to drop data based on the group proper
 ties. 
+
+## Transformation.
+
+- While aggregation must return a reduced version of the data, trans
+formation can return some transformed version of the full data to recombine. For
+such a transformation, the output is the same shape as the input. A common example
+is to center the data by subtracting the group-wise mean
