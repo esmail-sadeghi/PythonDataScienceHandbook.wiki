@@ -385,3 +385,8 @@ the type of output returned.
 - In the simple examples presented before, we split the DataFrame on a single column
 name. This is just one of many options by which the groups can be defined, and we’ll
 go through some other options for group specification here.
+
+## A list, array, series, or index providing the grouping keys. 
+
+- The key can be any series or list
+with a length matching that of the DataFrame.
