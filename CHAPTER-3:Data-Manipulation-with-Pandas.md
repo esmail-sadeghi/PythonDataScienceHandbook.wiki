@@ -390,3 +390,8 @@ go through some other options for group specification here.
 
 - The key can be any series or list
 with a length matching that of the DataFrame.
+
+## A dictionary or series mapping index to group.
+
+- Another method is to provide a dictionary
+that maps index values to the group keys .
