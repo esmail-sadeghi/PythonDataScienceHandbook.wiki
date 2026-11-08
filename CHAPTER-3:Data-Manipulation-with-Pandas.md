@@ -78,7 +78,7 @@ operations, both with basic arithmetic (addition, subtraction, multiplication, e
 with more sophisticated operations (trigonometric functions, exponential and loga
 rithmic functions, etc.). Pandas inherits much of this functionality from NumPy, and
 the ufuncs that we introduced in “Computation on NumPy Arrays: Universal Func
-tions” on page 50 are key to this.
+tions” on page 50 are key to this
 Pandas includes a couple useful twists, however: for unary operations like negation
 and trigonometric functions, these ufuncs will preserve index and column labels in the
 output, and for binary operations such as addition and multiplication, Pandas will
