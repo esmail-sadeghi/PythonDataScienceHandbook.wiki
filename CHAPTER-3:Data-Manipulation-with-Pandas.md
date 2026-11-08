@@ -395,3 +395,13 @@ with a length matching that of the DataFrame.
 
 - Another method is to provide a dictionary
 that maps index values to the group keys .
+
+## Any Python function.
+
+- Similar to mapping, you can pass any Python function that will
+input the index value and output the group
+
+## A list of valid keys. 
+   
+- Further, any of the preceding key choices can be combined to
+group on a multi-index
