@@ -45,7 +45,7 @@ index that lets you reference and modify data. This Index object is an interesti
 structure in itself, and it can be thought of either as an immutable array or as an
 ordered set (technically a multiset, as Index objects may contain repeated values).
 Those views have some interesting consequences in the operations available on Index
-objects
+objects .
 
 ## Data Indexing and Selection
 
