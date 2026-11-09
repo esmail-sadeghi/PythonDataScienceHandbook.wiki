@@ -405,3 +405,8 @@ input the index value and output the group
    
 - Further, any of the preceding key choices can be combined to
 group on a multi-index
+
+## Grouping example
+
+- As an example of this, in a couple lines of Python code we can put all these together
+and count discovered planets by method and by decade
