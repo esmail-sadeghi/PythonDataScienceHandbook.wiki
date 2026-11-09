@@ -410,3 +410,15 @@ group on a multi-index
 
 - As an example of this, in a couple lines of Python code we can put all these together
 and count discovered planets by method and by decade
+
+## Pivot Tables
+
+- We have seen how the GroupBy abstraction lets us explore relationships within a data
+set. A pivot table is a similar operation that is commonly seen in spreadsheets and
+other programs that operate on tabular data. The pivot table takes simple column
+wise data as input, and groups the entries into a two-dimensional table that provides
+a multidimensional summarization of the data. The difference between pivot tables
+and GroupBy can sometimes cause confusion; it helps me to think of pivot tables as
+essentially a multidimensional version of GroupBy aggregation. That is, you split
+apply-combine, but both the split and the combine happen across not a one
+dimensional index, but across a two-dimensional grid.
