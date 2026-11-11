@@ -422,3 +422,29 @@ and GroupBy can sometimes cause confusion; it helps me to think of pivot tables 
 essentially a multidimensional version of GroupBy aggregation. That is, you split
 apply-combine, but both the split and the combine happen across not a one
 dimensional index, but across a two-dimensional grid.
+
+## Motivating Pivot Tables
+
+- For the examples in this section, we’ll use the database of passengers on the Titanic,
+available through the Seaborn library 
+
+## Pivot Tables by Hand
+
+- To start learning more about this data, we might begin by grouping it according to
+gender, survival status, or some combination thereof. If you have read the previous
+section, you might be tempted to apply a GroupBy operation
+
+## Pivot Table Syntax
+
+- Here is the equivalent to the preceding operation using the pivot_table method of
+DataFrames
+
+## Multilevel pivot tables
+
+- Just as in the GroupBy, the grouping in pivot tables can be specified with multiple lev
+els, and via a number of options. For example, we might be interested in looking at
+age as a third dimension. 
+
+## Additional pivot table options
+
+- The full call signature of the pivot_table method of DataFrames is as follows
