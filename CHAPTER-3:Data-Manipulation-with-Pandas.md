@@ -456,3 +456,12 @@ ing features we can pull out of this dataset using the Pandas tools covered up t
 point. We must start by cleaning the data a bit, removing outliers caused by mistyped
 dates (e.g., June 31st) or missing values (e.g., June 99th). One easy way to remove
 these all at once is to cut outliers; we’ll do this via a robust sigma-clipping operation
+
+## Vectorized String Operations
+
+- One strength of Python is its relative ease in handling and manipulating string data.
+Pandas builds on this and provides a comprehensive set of vectorized string operations
+that become an essential piece of the type of munging required when one is working
+with (read: cleaning up) real-world data. In this section, we’ll walk through some of
+the Pandas string operations, and then take a look at using them to partially clean up
+a very messy dataset of recipes collected from the Internet.
