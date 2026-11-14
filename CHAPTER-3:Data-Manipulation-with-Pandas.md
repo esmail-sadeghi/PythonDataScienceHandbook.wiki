@@ -465,3 +465,9 @@ that become an essential piece of the type of munging required when one is worki
 with (read: cleaning up) real-world data. In this section, we’ll walk through some of
 the Pandas string operations, and then take a look at using them to partially clean up
 a very messy dataset of recipes collected from the Internet.
+
+## Introducing Pandas String Operations
+
+- We saw in previous sections how tools like NumPy and Pandas generalize arithmetic
+operations so that we can easily and quickly perform the same operation on many
+array elements.
