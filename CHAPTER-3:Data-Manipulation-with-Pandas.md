@@ -448,3 +448,11 @@ age as a third dimension.
 ## Additional pivot table options
 
 - The full call signature of the pivot_table method of DataFrames is as follows
+
+## Further data exploration
+
+- Though this doesn’t necessarily relate to the pivot table, there are a few more interest
+ing features we can pull out of this dataset using the Pandas tools covered up to this
+point. We must start by cleaning the data a bit, removing outliers caused by mistyped
+dates (e.g., June 31st) or missing values (e.g., June 99th). One easy way to remove
+these all at once is to cut outliers; we’ll do this via a robust sigma-clipping operation
