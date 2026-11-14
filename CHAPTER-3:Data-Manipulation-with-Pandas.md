@@ -471,3 +471,10 @@ a very messy dataset of recipes collected from the Internet.
 - We saw in previous sections how tools like NumPy and Pandas generalize arithmetic
 operations so that we can easily and quickly perform the same operation on many
 array elements.
+
+## Tables of Pandas String Methods
+
+- If you have a good understanding of string manipulation in Python, most of Pandas’
+string syntax is intuitive enough that it’s probably sufficient to just list a table of avail
+able methods; we will start with that here, before diving deeper into a few of the sub
+tleties. The examples in this section use the following series of names
