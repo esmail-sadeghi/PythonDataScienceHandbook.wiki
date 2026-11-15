@@ -477,4 +477,9 @@ array elements.
 - If you have a good understanding of string manipulation in Python, most of Pandas’
 string syntax is intuitive enough that it’s probably sufficient to just list a table of avail
 able methods; we will start with that here, before diving deeper into a few of the sub
-tleties. The examples in this section use the following series of names
+tleties.
+
+## Methods similar to Python string methods
+
+- Nearly all Python’s built-in string methods are mirrored by a Pandas vectorized string
+method. Here is a list of Pandas str methods that mirror Python string methods
