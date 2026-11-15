@@ -483,3 +483,22 @@ tleties.
 
 - Nearly all Python’s built-in string methods are mirrored by a Pandas vectorized string
 method. Here is a list of Pandas str methods that mirror Python string methods
+
+## Methods using regular expressions
+
+- In addition, there are several methods that accept regular expressions to examine the
+content of each string element, and follow some of the API conventions of Python’s
+built-in re module 
+
+## Miscellaneous methods
+
+- Finally, there are some miscellaneous methods that enable other convenient opera
+tions
+
+##  Vectorized item access and slicing.
+
+-  The get() and slice() operations, in particular,
+enable vectorized element access from each array. For example, we can get a slice of
+the first three characters of each array using str.slice(0, 3). Note that this behav
+ior is also available through Python’s normal indexing syntax—for example,
+df.str.slice(0, 3) is equivalent to df.str[0:3]
