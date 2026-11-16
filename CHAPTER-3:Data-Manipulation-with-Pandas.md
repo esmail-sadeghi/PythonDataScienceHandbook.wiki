@@ -502,3 +502,11 @@ enable vectorized element access from each array. For example, we can get a slic
 the first three characters of each array using str.slice(0, 3). Note that this behav
 ior is also available through Python’s normal indexing syntax—for example,
 df.str.slice(0, 3) is equivalent to df.str[0:3]
+
+## Example: Recipe Database
+
+- These vectorized string operations become most useful in the process of cleaning up
+messy, real-world data. Here I’ll walk through an example of that, using an open
+recipe database compiled from various sources on the Web. Our goal will be to parse
+the recipe data into ingredient lists, so we can quickly find a recipe based on some
+ingredients we have on hand.
