@@ -510,3 +510,13 @@ messy, real-world data. Here I’ll walk through an example of that, using an op
 recipe database compiled from various sources on the Web. Our goal will be to parse
 the recipe data into ingredient lists, so we can quickly find a recipe based on some
 ingredients we have on hand.
+
+## A simple recipe recommender
+
+- Let’s go a bit further, and start working on a simple recipe recommendation system:
+given a list of ingredients, find a recipe that uses all those ingredients. While concep
+tually straightforward, the task is complicated by the heterogeneity of the data: there
+is no easy operation, for example, to extract a clean list of ingredients from each row.
+So we will cheat a bit: we’ll start with a list of common ingredients, and simply search
+to see whether they are in each recipe’s ingredient list. For simplicity, let’s just stick
+with herbs and spices for the time being
