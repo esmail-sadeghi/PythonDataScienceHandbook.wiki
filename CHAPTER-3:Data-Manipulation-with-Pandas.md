@@ -520,3 +520,25 @@ is no easy operation, for example, to extract a clean list of ingredients from e
 So we will cheat a bit: we’ll start with a list of common ingredients, and simply search
 to see whether they are in each recipe’s ingredient list. For simplicity, let’s just stick
 with herbs and spices for the time being
+
+## Working with Time Series
+
+- Pandas was developed in the context of financial modeling, so as you might expect, it
+contains a fairly extensive set of tools for working with dates, times, and time
+indexed data. Date and time data comes in a few flavors, which we will discuss here:
+• Time stamps reference particular moments in time (e.g., July 4th, 2015, at 7:00
+a.m.).
+• Time intervals and periods reference a length of time between a particular begin
+ning and end point—for example, the year 2015. Periods usually reference a spe
+cial case of time intervals in which each interval is of uniform length and does
+not overlap (e.g., 24 hour-long periods constituting days).
+• Time deltas or durations reference an exact length of time (e.g., a duration of
+22.56 seconds).
+In this section, we will introduce how to work with each of these types of date/time
+data in Pandas. This short section is by no means a complete guide to the time series
+tools available in Python or Pandas, but instead is intended as a broad overview of
+how you as a user should approach working with time series. We will start with a
+brief discussion of tools for dealing with dates and times in Python, before moving
+more specifically to a discussion of the tools provided by Pandas. After listing some
+resources that go into more depth, we will review some short examples of working
+with time series data in Pandas.
