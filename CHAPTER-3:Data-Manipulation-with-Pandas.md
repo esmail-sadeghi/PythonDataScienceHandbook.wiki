@@ -542,3 +542,10 @@ brief discussion of tools for dealing with dates and times in Python, before mov
 more specifically to a discussion of the tools provided by Pandas. After listing some
 resources that go into more depth, we will review some short examples of working
 with time series data in Pandas.
+
+## Dates and Times in Python
+
+- The Python world has a number of available representations of dates, times, deltas,
+and timespans. While the time series tools provided by Pandas tend to be the most
+useful for data science applications, it is helpful to see their relationship to other
+packages used in Python.
