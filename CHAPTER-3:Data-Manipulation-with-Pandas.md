@@ -549,3 +549,24 @@ with time series data in Pandas.
 and timespans. While the time series tools provided by Pandas tend to be the most
 useful for data science applications, it is helpful to see their relationship to other
 packages used in Python.
+
+## Native Python dates and times: datetime and dateutil
+
+- Python’s basic objects for working with dates and times reside in the built-in date
+time module. Along with the third-party dateutil module, you can use it to quickly
+perform a host of useful functionalities on dates and times. 
+
+## Typed arrays of times: NumPy’s datetime64
+
+- The weaknesses of Python’s datetime format inspired the NumPy team to add a set of
+native time series data type to NumPy. The datetime64 dtype encodes dates as 64-bit
+integers, and thus allows arrays of dates to be represented very compactly. The date
+time64 requires a very specific input format
+
+## Dates and times in Pandas: Best of both worlds
+
+- Pandas builds upon all the tools just discussed to provide a Timestamp object, which
+combines the ease of use of datetime and dateutil with the efficient storage and
+vectorized interface of numpy.datetime64. From a group of these Timestamp objects,
+Pandas can construct a DatetimeIndex that can be used to index data in a Series or
+DataFrame;
