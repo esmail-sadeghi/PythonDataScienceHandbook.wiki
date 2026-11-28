@@ -570,3 +570,17 @@ combines the ease of use of datetime and dateutil with the efficient storage and
 vectorized interface of numpy.datetime64. From a group of these Timestamp objects,
 Pandas can construct a DatetimeIndex that can be used to index data in a Series or
 DataFrame;
+
+## Dates and times in Pandas: Best of both worlds
+
+- Pandas builds upon all the tools just discussed to provide a Timestamp object, which
+combines the ease of use of datetime and dateutil with the efficient storage and
+vectorized interface of numpy.datetime64. From a group of these Timestamp objects,
+Pandas can construct a DatetimeIndex that can be used to index data in a Series or
+DataFrame; we’ll see many examples of this below.
+
+## Pandas Time Series: Indexing by Time
+
+- Where the Pandas time series tools really become useful is when you begin to index
+data by timestamps. For example, we can construct a Series object that has time
+indexed data:
