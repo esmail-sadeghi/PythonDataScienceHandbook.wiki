@@ -608,3 +608,10 @@ functions for this purpose: pd.date_range() for timestamps, pd.period_range() fo
 periods, and pd.timedelta_range() for time deltas. We’ve seen that Python’s range() and NumPy’s np.arange() turn a startpoint, endpoint, and optional stepsize
 into a sequence. Similarly, pd.date_range() accepts a start date, an end date, and an
 optional frequency code to create a regular sequence of dates. 
+
+## Frequencies and Offsets
+
+- Fundamental to these Pandas time series tools is the concept of a frequency or date
+offset. Just as we saw the D (day) and H (hour) codes previously, we can use such codes
+to specify any desired frequency spacing. Table 3-7 summarizes the main codes
+available.
