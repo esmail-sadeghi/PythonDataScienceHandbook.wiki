@@ -600,3 +600,11 @@ PeriodIndex.
 • For time deltas or durations, Pandas provides the Timedelta type. Timedelta is a
 more efficient replacement for Python’s native datetime.timedelta type, and is
 based on numpy.timedelta64. The associated index structure is TimedeltaIndex.
+
+## Regular sequences: pd.date_range()
+
+- To make the creation of regular date sequences more convenient, Pandas offers a few
+functions for this purpose: pd.date_range() for timestamps, pd.period_range() for
+periods, and pd.timedelta_range() for time deltas. We’ve seen that Python’s range() and NumPy’s np.arange() turn a startpoint, endpoint, and optional stepsize
+into a sequence. Similarly, pd.date_range() accepts a start date, an end date, and an
+optional frequency code to create a regular sequence of dates. 
