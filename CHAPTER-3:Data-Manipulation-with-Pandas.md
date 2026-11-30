@@ -584,3 +584,19 @@ DataFrame; we’ll see many examples of this below.
 - Where the Pandas time series tools really become useful is when you begin to index
 data by timestamps. For example, we can construct a Series object that has time
 indexed data:
+
+## Pandas Time Series Data Structures
+
+This section will introduce the fundamental Pandas data structures for working with
+time series data:
+
+• For time stamps, Pandas provides the Timestamp type. As mentioned before, it is
+essentially a replacement for Python’s native datetime, but is based on the more
+efficient numpy.datetime64 data type. The associated index structure is
+DatetimeIndex.
+• For time periods, Pandas provides the Period type. This encodes a fixed
+frequency interval based on numpy.datetime64. The associated index structure is
+PeriodIndex.
+• For time deltas or durations, Pandas provides the Timedelta type. Timedelta is a
+more efficient replacement for Python’s native datetime.timedelta type, and is
+based on numpy.timedelta64. The associated index structure is TimedeltaIndex.
