@@ -613,5 +613,33 @@ optional frequency code to create a regular sequence of dates.
 
 - Fundamental to these Pandas time series tools is the concept of a frequency or date
 offset. Just as we saw the D (day) and H (hour) codes previously, we can use such codes
-to specify any desired frequency spacing. Table 3-7 summarizes the main codes
-available.
+to specify any desired frequency spacing. 
+
+## Resampling, Shifting, and Windowing
+
+- The ability to use dates and times as indices to intuitively organize and access data is
+an important piece of the Pandas time series tools. The benefits of indexed data in
+general (automatic alignment during operations, intuitive data slicing and access,
+etc.) still apply, and Pandas provides several additional time series–specific
+operations.
+
+## Resampling and converting frequencies
+
+- One common need for time series data is resampling at a higher or lower frequency.
+You can do this using the resample() method, or the much simpler asfreq() method. The primary difference between the two is that resample() is fundamentally
+a data aggregation, while asfreq() is fundamentally a data selection.
+
+## Time-shifts
+
+- Another common time series–specific operation is shifting of data in time. Pandas
+has two closely related methods for computing this: shift() and tshift(). In short,
+the difference between them is that shift() shifts the data, while tshift() shifts the
+index. In both cases, the shift is specified in multiples of the frequency.
+
+## Rolling windows
+
+- Rolling statistics are a third type of time series–specific operation implemented by
+Pandas. These can be accomplished via the rolling() attribute of Series and Data
+Frame objects, which returns a view similar to what we saw with the groupby opera
+tion. This rolling view makes available
+a number of aggregation operations by default.
