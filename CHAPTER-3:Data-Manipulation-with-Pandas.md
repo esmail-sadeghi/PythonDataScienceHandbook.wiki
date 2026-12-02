@@ -643,3 +643,24 @@ Pandas. These can be accomplished via the rolling() attribute of Series and Data
 Frame objects, which returns a view similar to what we saw with the groupby opera
 tion. This rolling view makes available
 a number of aggregation operations by default.
+
+## Visualizing the data
+
+- We can gain some insight into the dataset by visualizing it.
+
+## High-Performance Pandas: eval() and query()
+
+- As we’ve already seen in previous chapters, the power of the PyData stack is built
+upon the ability of NumPy and Pandas to push basic operations into C via an intu
+itive syntax: examples are vectorized/broadcasted operations in NumPy, and
+grouping-type operations in Pandas. While these abstractions are efficient and effec tive for many common use cases, they often rely on the creation of temporary inter
+mediate objects, which can cause undue overhead in computational time and
+memory use.
+As of version 0.13 (released January 2014), Pandas includes some experimental tools
+that allow you to directly access C-speed operations without costly allocation of inter
+mediate arrays. These are the eval() and query() functions, which rely on the
+Numexpr package.
+
+## Motivating query() and eval(): Compound Expressions
+
+- We’ve seen previously that NumPy and Pandas support fast vectorized operations
