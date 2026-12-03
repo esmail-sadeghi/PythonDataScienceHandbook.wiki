@@ -669,3 +669,25 @@ Numexpr package.
 
 - The eval() function in Pandas uses string expressions to efficiently compute opera
 tions using DataFrames.
+
+## Operations supported by pd.eval()
+
+- As of Pandas v0.16, pd.eval() supports a wide range of operations. To demonstrate
+these, we’ll use the following integer DataFrames:
+
+## Arithmetic operators.    
+
+- pd.eval() supports all arithmetic operators.
+
+## Comparison operators.    
+
+- chained expressions:pd.eval() supports all comparison operators, including
+
+## Bitwise operators.    
+
+- pd.eval() supports the & and | bitwise operators
+
+## Object attributes and indices.    
+
+- pd.eval() supports access to object attributes via the
+obj.attr syntax, and indexes via the obj[index] syntax
