@@ -8,7 +8,7 @@ rather than simple integer indices. As we will see during the course of this cha
 Pandas provides a host of useful tools, methods, and functionality on top of the basic
 data structures, but nearly everything that follows will require an understanding of
 what these structures are. Thus, before we go any further, let’s introduce these three
-fundamental Pandas data structures: the Series, DataFrame, and Index .
+fundamental Pandas data structures: the Series, DataFrame, and Index 
 
 ## The Pandas Series Object
 
