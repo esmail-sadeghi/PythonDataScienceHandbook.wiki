@@ -691,3 +691,22 @@ these, we’ll use the following integer DataFrames:
 
 - pd.eval() supports access to object attributes via the
 obj.attr syntax, and indexes via the obj[index] syntax
+
+## Other operations.    
+
+- Other operations, such as function calls, conditional statements,
+loops, and other more involved constructs, are currently not implemented in
+pd.eval(). If you’d like to execute these more complicated types of expressions, you
+can use the Numexpr library itself.
+
+## DataFrame.eval() for Column-Wise Operations
+
+- Just as Pandas has a top-level pd.eval() function, DataFrames have an eval()
+method that works in similar ways. The benefit of the eval() method is that columns
+can be referred to by name.
+
+## Assignment in DataFrame.eval()
+
+- In addition to the options just discussed, DataFrame.eval() also allows assignment
+to any column. Let’s use the DataFrame from before, which has columns 'A', 'B', and
+'C'
