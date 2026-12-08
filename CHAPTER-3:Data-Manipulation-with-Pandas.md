@@ -710,3 +710,20 @@ can be referred to by name.
 - In addition to the options just discussed, DataFrame.eval() also allows assignment
 to any column. Let’s use the DataFrame from before, which has columns 'A', 'B', and
 'C'
+
+## Local variables in DataFrame.eval()
+
+- The DataFrame.eval() method supports an additional syntax that lets it work with
+local Python variables.
+
+## DataFrame.query() Method
+
+- The DataFrame has another method based on evaluated strings, called the query()
+method. 
+
+## Performance: When to Use These Functions
+
+- When considering whether to use these functions, there are two considerations: com
+putation time and memory use. Memory use is the most predictable aspect. As already
+mentioned, every compound expression involving NumPy arrays or Pandas Data
+Frames will result in implicit creation of temporary arrays
